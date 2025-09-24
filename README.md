@@ -1,7 +1,7 @@
 # Passive Fund Construction
 
 ### Overview
-This project constructs a passive superannuation fund designed to mimic the performance of the Straits Times Index (STI). Using Markowitz Mean-Variance Portfolio Theory, the project optimizes portfolio weights for a selection of Singapore and Australian equities and Treasury Bills. This work was developed for an actuarial science course and demonstrates key portfolio optimization principles with real-world data. The full project and its details are available on my web portfolio: https://quenstance.pages.dev/projects/passive-fund-construction/
+This project constructs a passive superannuation fund designed to mimic the performance of the Straits Times Index (STI). Using Markowitz Mean-Variance Portfolio Theory, the project optimizes portfolio weights for a selection of Singapore and Australian equities and Treasury Bills. This work was developed for an actuarial science course and demonstrates key portfolio optimization principles with real-world data. The project details are available [here](https://quenstance.pages.dev/projects/passive-fund-construction/).
 
 ### How to Use
 This project was primarily developed using VBA within Microsoft Excel. To replicate the analysis, you will need:
